@@ -1,0 +1,9 @@
+Euler-form membership, Omega and omega agree for 1 <= n <= 1,000,000.
+Threshold              E       E(3,0)       E(4,0)      E(4,-3)       E(3,5)
+    1,000            142            2            0           91            0
+   10,000          1,139           29            7          707            1
+  100,000          8,986          248           56        5,550           15
+1,000,000         72,727        1,967          439       45,164          122
+At n=5, (4,-3) holds and (3,0) fails.
+Least-prime exponent thresholds agree in 80,850 finite comparisons.
+The limiting densities and intercept asymptotics are proved in Theorems 1 and 2.

@@ -1,0 +1,203 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Prime-factor densities in Euler forms: a refutation of Zelinsky's Conjecture 1},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Relative densities in Euler forms; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\DeclareMathOperator{\ord}{v}
+\title{Prime-factor densities in Euler forms:\\ a refutation of Zelinsky's Conjecture~1}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{27 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Contrary to Zelinsky's Conjecture~1 (\emph{Integers} 21 (2021), A76, \S7, p.~48), the ratio of the counts for any two fixed prime-factor inequalities of the proposed type has a positive limit within the Euler forms. The individual limiting densities are explicit reciprocal-square sums, correcting Theorem~9 of the same paper. At fixed slope, increasing the intercept reduces the limiting density exponentially, with an explicit positive factor of period two: the base is $2$ for all Euler forms and $3$ for odd Euler forms.
+\end{abstract}
+
+\section{The Euler-form counting problem}
+Let $E$ be the set of positive integers $n=q^a m^2$ with $a,m$ positive,
+$q$ prime, $q\equiv a\equiv 1\pmod 4$ and $q\nmid m$, as defined in
+\cite[\S7, p.~47]{zelinsky}. There is no parity restriction on $m$.
+Write $E(x)=\#\{n\in E:n\le x\}$. Let $\Omega(n)$ and $\omega(n)$
+count prime factors with and without multiplicity, respectively, both
+taking value zero at $1$. For real $\alpha,\beta$, let $E_{\alpha,\beta}(x)$ count
+$n\in E$ up to $x$ such that
+\begin{equation}\label{eq:or}
+  \Omega(n)\ge \alpha\omega(n)+\beta.
+\end{equation}
+For $\alpha_1>\alpha_2>2$ and arbitrary real $\beta_1,\beta_2$, Conjecture~1
+asserts both inclusion of the first set in the second and a limiting count
+ratio of zero. Inclusion is automatic for equal intercepts, but not for
+arbitrary intercepts. The density assertion fails even when the sets are nested.
+
+\section{The limiting densities}
+Set
+\[
+  S_{\alpha,\beta}=\{s\ge 1:2\Omega(s)+1\ge\alpha(\omega(s)+1)+\beta\},
+  \qquad W_{\alpha,\beta}=\sum_{s\in S_{\alpha,\beta}}s^{-2},
+\]
+where $s$ ranges over positive integers. Write $\zeta(2)=\sum_{s\ge1}s^{-2}$.
+\begin{theorem}\label{thm:main}
+For all fixed real $\alpha,\beta$, as $x\to\infty$,
+\begin{equation}\label{eq:asymptotics}
+   E(x)\sim \frac{\zeta(2)}2\frac{x}{\log x},
+   \qquad E_{\alpha,\beta}(x)\sim\frac{W_{\alpha,\beta}}2\frac{x}{\log x},
+   \qquad W_{\alpha,\beta}>0.
+\end{equation}
+Consequently $E_{\alpha,\beta}(x)/E(x)$ tends to $W_{\alpha,\beta}/\zeta(2)$,
+and the ratio for any two fixed pairs tends to $W_{\alpha_1,\beta_1}/W_{\alpha_2,\beta_2}>0$.
+\end{theorem}
+
+\begin{proof}
+Each $n\in E$ has exactly one prime $q$ to an odd exponent. It can be
+written uniquely as $n=q s^2$ with $s=q^{(a-1)/2}m$. Conversely $q s^2\in E$
+if $q\equiv 1\pmod 4$ is prime and $\ord_q(s)$, the exponent of $q$ in $s$,
+is even: then $1+2\ord_q(s)\equiv 1\pmod4$ and the remaining square factor
+is coprime to $q$.
+
+For fixed $s$, let $B_s(x)$ count such $q$ with $q s^2\le x$, and let
+$A_s(x)$ count those also satisfying~\eqref{eq:or}. For $q\nmid s$,
+\[
+  \Omega(qs^2)=2\Omega(s)+1,\qquad \omega(qs^2)=\omega(s)+1.
+\]
+Only the finitely many prime divisors of $s$ can change these counts. With
+$\pi(y;4,1)=\#\{q\le y:q\text{ prime},\ q\equiv1\pmod4\}$, this gives,
+uniformly in $x$ for fixed $s$,
+\[
+  B_s(x)=\pi(x/s^2;4,1)+O(\omega(s)),\qquad
+  A_s(x)=\mathbf{1}_{S_{\alpha,\beta}}(s)\,\pi(x/s^2;4,1)+O(\omega(s)).
+\]
+The prime number theorem for progressions gives $\pi(y;4,1)\sim y/(2\log y)$
+\cite[Theorem~4.12]{kedlaya}. For each fixed $s$, we obtain
+\[
+  \frac{B_s(x)}{x/\log x}\to\frac{1}{2s^2},\qquad
+  \frac{A_s(x)}{x/\log x}\to\frac{\mathbf{1}_{S_{\alpha,\beta}}(s)}{2s^2}.
+\]
+
+To sum these limits, fix a positive integer $M$. For $M<s\le x^{1/4}$,
+we have $x/s^2\ge\sqrt{x}$. The prime number theorem bound
+$\pi(y;4,1)\le C y/\log y$ for $y\ge2$ gives
+\[
+   \sum_{M<s\le x^{1/4}} B_s(x)
+      \le 2C\frac{x}{\log x}\sum_{s>M}s^{-2}.
+\]
+For $s>x^{1/4}$, counting all positive integers $q\le x/s^2$ gives
+$\sum_{s>x^{1/4}} B_s(x)\le x\sum_{s>x^{1/4}}s^{-2}=O(x^{3/4})$.
+These bounds also apply to $A_s(x)\le B_s(x)$. Uniqueness of the
+representation lets us sum over $s$; first letting $x\to\infty$ with
+$M$ fixed and then $M\to\infty$ proves the two normalized limits.
+Finally, $s=3^h$ for any positive integer $h$ with $2h+1\ge 2\alpha+\beta$
+belongs to $S_{\alpha,\beta}$, so $W_{\alpha,\beta}>0$.
+\end{proof}
+
+\section{Sharp decay with the intercept}
+Use $r=2$ for all Euler forms and $r=3$ for odd Euler forms. Let
+$W^{(r)}_{\alpha,\beta}$ be the sum defining $W_{\alpha,\beta}$ restricted
+to $s$ with no prime factor below $r$. Let $Z_r$ be the sum of $s^{-2}$ over
+all such $s$, without the prime-factor inequality. Thus $Z_2=\zeta(2)$ and
+$Z_3=(1-2^{-2})\zeta(2)$. Since $q$ is odd, $qs^2$ is odd exactly when
+$s$ is odd. The proof of Theorem~\ref{thm:main}, with the summation so
+restricted, gives the limiting relative density $W^{(r)}_{\alpha,\beta}/Z_r$
+within the corresponding class. We now let $\beta$ tend to infinity
+\emph{after} taking that limit.
+
+For a positive integer $t$ put $D_\alpha(t)=2\Omega(t)-\alpha\omega(t)$.
+Write $\mathcal T_r$ for the positive integers whose prime factors are all
+strictly greater than $r$, including $1$, and $r_+$ for the next prime after $r$.
+
+\begin{theorem}\label{thm:intercept}
+Fix $\alpha\in\mathbb R$ and $r<u<r_+$. As $\beta\to+\infty$ through real values,
+\begin{equation}\label{eq:tail}
+  W^{(r)}_{\alpha,\beta}=r^{-\beta}H_{\alpha,r}(\beta)+O_{\alpha,r,u}(u^{-\beta}),
+\end{equation}
+where the following function has period $2$ and is bounded above and away from zero:
+\[
+ H_{\alpha,r}(\beta)=\frac{1}{1-r^{-2}}
+   \sum_{t\in\mathcal T_r}\frac{r^{\beta-2\lceil(\beta+2\alpha-1-D_\alpha(t))/2\rceil}}{t^2}.
+\]
+In particular $W^{(r)}_{\alpha,\beta+2}/W^{(r)}_{\alpha,\beta}\to r^{-2}$.
+\end{theorem}
+
+\begin{proof}
+For $1<z<r_+$ the moment sum converges:
+\[
+ \sum_{t\in\mathcal T_r}t^{-2} z^{D_\alpha(t)}
+  =\prod_{p>r}\left(1+\frac{z^{2-\alpha}}{p^2-z^2}\right)<\infty,
+\]
+where $p$ ranges over primes. Indeed, each local sum over positive prime
+exponents is geometric, and the increments of the product are $O(p^{-2})$.
+The exponent of $r$ in the formula for $H$ is between $D_\alpha(t)-2\alpha-1$
+and $D_\alpha(t)-2\alpha+1$. The moment bound at $z=r$ proves a uniform
+upper bound; the term $t=1$ proves a uniform positive lower bound. Increasing
+$\beta$ by two increases the ceiling by one, giving periodicity.
+
+Write $s=r^k t$ with $t\in\mathcal T_r$. For $k=0$, the constraint is
+$D_\alpha(t)\ge \beta+\alpha-1$, so the total weight is at most
+$u^{-(\beta+\alpha-1)}\sum_{t\in\mathcal T_r}t^{-2}u^{D_\alpha(t)}$.
+For $k\ge1$, $D_\alpha(r^kt)=2k-\alpha+D_\alpha(t)$. The exponent $k$ must
+be at least $\max(1,m_t)$, where $m_t=\lceil(B-D_\alpha(t))/2\rceil$ and
+$B=\beta+2\alpha-1$. The sum in $k$ for each $t$ is
+$r^{-2\max(1,m_t)}/(1-r^{-2})$. Dropping the maximum gives exactly
+$r^{-\beta}H_{\alpha,r}(\beta)$ after summation over $t$ with weight $t^{-2}$.
+It can overcount only when $D_\alpha(t)\ge B$. There the excess before
+multiplying by $t^{-2}/(1-r^{-2})$ is bounded by
+\[
+  r^{-2m_t}\le r^{D_\alpha(t)-B}\le u^{D_\alpha(t)-B}.
+\]
+The moment bound at $z=u$ makes the total excess $O_{\alpha,r,u}(u^{-\beta})$.
+Combining the $k=0$ and $k\ge1$ estimates proves~\eqref{eq:tail}.
+Periodicity, the positive lower bound and $u>r$ give the ratio limit.
+\end{proof}
+
+\section{Consequences and formal statements}
+For $(\alpha_1,\beta_1)=(4,0)$ and $(\alpha_2,\beta_2)=(3,0)$ the sets are
+nested and the limiting ratio lies strictly between zero and one: $s=3^4$
+belongs to both sets of square factors, whereas $s=3^3$ belongs only to
+$S_{3,0}$. Conjecture~1 therefore fails even under the inclusion it requires.
+Inclusion itself can fail for differing intercepts: $n=5$ satisfies
+\eqref{eq:or} for $(4,-3)$ but not for $(3,0)$.
+
+Theorem~9 of \cite[\S7, p.~48]{zelinsky} says that \eqref{eq:or} is strong
+for $\alpha>2$, meaning $E_{\alpha,\beta}(x)/E(x)\to0$. Its limit is instead
+strictly positive. The relevant distribution is the one within $E$, not
+among all positive integers. These corrections concern relative density in $E$,
+not the paper's necessary inequalities for odd perfect numbers.
+
+In \href{https://github.com/the-omega-institute/trureturing/blob/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Arith/Abundancy/ZelinskyOmegaRatioDensity.lean}{\texttt{ZelinskyOmegaRatioDensity.lean}},
+\texttt{relative\_density\_pos} proves a positive eventual lower bound for
+$E_{\alpha,\beta}(X)/E(X)$ at integer thresholds, and \texttt{result} refutes
+Conjecture~1 using the nested pair $(4,0),(3,0)$. The underlying
+\texttt{EulerForm} and \texttt{eulerCount} are defined in
+\href{https://github.com/the-omega-institute/trureturing/blob/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Arith/Abundancy/StrongPseudoperfectEulerDensity.lean}{\texttt{StrongPseudoperfectEulerDensity.lean}}.
+The exact density limits, the intercept law and the example $n=5$
+are established by the written arguments above.
+
+\begin{thebibliography}{9}
+\bibitem{zelinsky} J.~Zelinsky, On the total number of prime factors of an odd
+perfect number, \emph{Integers} \textbf{21} (2021), A76, 55~pp.
+\url{https://math.colgate.edu/~integers/v76/v76.pdf}.
+\bibitem{kedlaya} K.~S.~Kedlaya, \emph{Notes on analytic number theory},
+\S4.4, Theorem~4.12.
+\url{https://kskedlaya.org/ant/chap-primes-in-ap.html#T-pnt-progression}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

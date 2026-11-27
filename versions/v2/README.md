@@ -1,0 +1,25 @@
+# Prime-factor densities in Euler forms: a refutation of Zelinsky's Conjecture 1
+
+**Authors:** Haobo Ma, Wenlin Zhang
+
+Contrary to Zelinsky's Conjecture 1 (Integers 21 (2021), A76, §7, p. 48), the ratio of the counts for any two fixed prime-factor inequalities of the proposed type has a positive limit within the Euler forms. The individual limiting densities are explicit reciprocal-square sums, correcting Theorem 9 of the same paper. At fixed slope, increasing the intercept reduces the limiting density exponentially, with an explicit positive factor of period two: the base is 2 for all Euler forms and 3 for odd Euler forms.
+
+- PDF: [frozen public file](paper.pdf)
+- License: CC-BY-4.0
+- Version: 2
+- Mathesis record: [zelinsky-2021-conjecture-1-or-density](https://mathesis-omega-research.apps.chrono-ai.fun/papers/zelinsky-2021-conjecture-1-or-density?version=2)
+
+## How to cite
+
+Haobo Ma, Wenlin Zhang (2026). Prime-factor densities in Euler forms: a refutation of Zelinsky's Conjecture 1. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/zelinsky-2021-conjecture-1-or-density?version=2
+
+## Statement progress
+
+| Statement | Formalization status | Source | Verification basis |
+|---|---|---|---|
+| Theorem (s1) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Arith/Abundancy/ZelinskyOmegaRatioDensity.lean) | No public receipt |
+| Theorem (s2) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Arith/Abundancy/ZelinskyOmegaRatioDensity.lean) | No public receipt |
+
+## Contributions
+
+Original authors are listed above. Formalization contributors and attribution are retained in `formalization/nodes.json`; repository pull requests do not confer verification or credit. Submit formalization attempts through the Mathesis attempt path described in [CONTRIBUTING.md](CONTRIBUTING.md).

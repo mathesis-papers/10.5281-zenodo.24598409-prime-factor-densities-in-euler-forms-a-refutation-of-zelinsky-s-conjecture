@@ -1,0 +1,15 @@
+{
+  "id": "zelinsky-2021-conjecture-1-or-density",
+  "revision": 2,
+  "problem_ids": ["zelinsky-2021-conjecture-1-or-density"],
+  "topic": "Prime-factor inequalities and their relative densities within Euler forms",
+  "title": "Prime-factor densities in Euler forms: a refutation of Zelinsky's Conjecture 1",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "Contrary to Zelinsky's Conjecture 1 (Integers 21 (2021), A76, §7, p. 48), the ratio of the counts for any two fixed prime-factor inequalities of the proposed type has a positive limit within the Euler forms. The individual limiting densities are explicit reciprocal-square sums, correcting Theorem 9 of the same paper. At fixed slope, increasing the intercept reduces the limiting density exponentially, with an explicit positive factor of period two: the base is 2 for all Euler forms and 3 for odd Euler forms.",
+  "summary": "The written proofs give exact positive limiting densities and the sharp intercept asymptotics. The Lean declarations relative_density_pos and result establish a positive eventual lower bound and refute Conjecture 1 for the nested pair (4,0),(3,0).",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Arith/Abundancy/ZelinskyOmegaRatioDensity.lean"
+}

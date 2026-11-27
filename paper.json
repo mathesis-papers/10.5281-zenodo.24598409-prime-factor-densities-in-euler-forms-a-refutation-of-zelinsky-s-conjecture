@@ -1,0 +1,66 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 69326,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "0c75de567aab60332b2da60f2d0c184475846a880f5be6bab58ccf0cea5e6727",
+      "sha256": "0c75de567aab60332b2da60f2d0c184475846a880f5be6bab58ccf0cea5e6727"
+    },
+    "source": {
+      "bytes": 8383,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "b4277f912879c90ad8c08e1a3b30fcecf3bd60d16d95a896e85853a3ba578d00",
+      "sha256": "b4277f912879c90ad8c08e1a3b30fcecf3bd60d16d95a896e85853a3ba578d00"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Contrary to Zelinsky's Conjecture 1 (Integers 21 (2021), A76, §7, p. 48), the ratio of the counts for any two fixed prime-factor inequalities of the proposed type has a positive limit within the Euler forms. The individual limiting densities are explicit reciprocal-square sums, correcting Theorem 9 of the same paper. At fixed slope, increasing the intercept reduces the limiting density exponentially, with an explicit positive factor of period two: the base is 2 for all Euler forms and 3 for odd Euler forms.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "lean_source": {
+      "revision": "dc44a77dcd06fef386d395ef43e4d94a8f7b7788",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Arith/Abundancy/ZelinskyOmegaRatioDensity.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 69326,
+      "sha256": "0c75de567aab60332b2da60f2d0c184475846a880f5be6bab58ccf0cea5e6727",
+      "url": "/api/v1/collected-papers/zelinsky-2021-conjecture-1-or-density/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-11-27T17:43:53.728464139Z",
+    "record": "zelinsky-2021-conjecture-1-or-density",
+    "repository_name": "zelinsky-2021-conjecture-1-or-density",
+    "source": {
+      "bytes": 8383,
+      "sha256": "b4277f912879c90ad8c08e1a3b30fcecf3bd60d16d95a896e85853a3ba578d00",
+      "url": "/api/v1/collected-papers/zelinsky-2021-conjecture-1-or-density/files/source?version=2"
+    },
+    "title": "Prime-factor densities in Euler forms: a refutation of Zelinsky's Conjecture 1",
+    "versions": [
+      {
+        "previous_version": null,
+        "published_on": "2026-11-27T17:43:53.728464139Z",
+        "revision": "2",
+        "version": 2
+      }
+    ],
+    "work": "zelinsky-2021-conjecture-1-or-density"
+  }
+}
