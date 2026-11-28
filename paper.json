@@ -31,6 +31,7 @@
     "concept_doi": "10.5281/zenodo.24598409",
     "current_version": 2,
     "doi": "10.5281/zenodo.24598410",
+    "kind": "note",
     "lean_source": {
       "revision": "dc44a77dcd06fef386d395ef43e4d94a8f7b7788",
       "url": "https://github.com/the-omega-institute/trureturing/blob/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Arith/Abundancy/ZelinskyOmegaRatioDensity.lean"
@@ -55,10 +56,12 @@
     "title": "Prime-factor densities in Euler forms: a refutation of Zelinsky's Conjecture 1",
     "versions": [
       {
+        "changelog": null,
         "previous_version": null,
         "published_on": "2026-11-27T17:43:53.728464139Z",
         "revision": "2",
-        "version": 2
+        "version": 2,
+        "version_label": null
       }
     ],
     "work": "zelinsky-2021-conjecture-1-or-density"
